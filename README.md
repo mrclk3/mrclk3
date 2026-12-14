@@ -6,7 +6,7 @@
 <!-- DYNAMISCHE TYPING-ANIMATION -->
 <div align="center">
   <a href="https://marcel.kollbacher.de">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=2563EB¢er=true&vCenter=true&width=650&lines=Dualer+Informatikstudent+%40+h_da;Edge-KI+%26+Prototyping+%40+COUNT%2BCARE+IT-Lab;Self-Hosting+%26+Linux-Infrastruktur+aus+dem+Odenwald;SaaS-Entwickler+hinter+betterDienstplan.de" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=3B82F6¢er=true&vCenter=true&width=650&lines=Dualer+Informatikstudent+%40+h_da;Edge-KI+%26+Prototyping+%40+COUNT%2BCARE+IT-Lab;Self-Hosting+%26+Linux-Infrastruktur+aus+dem+Odenwald;SaaS-Entwickler+hinter+betterDienstplan.de" alt="Typing SVG" />
   </a>
 </div>
 
